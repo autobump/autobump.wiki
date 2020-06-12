@@ -1,0 +1,1 @@
+Represents an object that holds the result of committing a bump to a new branch. It holds the name of the new branch as well as the commit message. 
