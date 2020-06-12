@@ -1,0 +1,1 @@
+Represents an object that contains notes that have been published Github on the new release of a library. If available, Autobump adds release notes as a comment on pull requests. 
