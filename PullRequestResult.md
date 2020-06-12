@@ -1,1 +1,0 @@
-Represents an object that holds the result of creating a pull request in a git provider.
