@@ -1,0 +1,1 @@
+Represents an object that facilitates obtaining release notes for the new release of a library. 
