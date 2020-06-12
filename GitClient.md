@@ -1,0 +1,1 @@
+Represents an object that facilitates git actions, such as cloning a repository; creating, committing, pushing and deleting a branch, and rebasing it to the master branch.
