@@ -1,1 +1,0 @@
-Represents an object that holds the result of deleting a branch, notably the branchname.
