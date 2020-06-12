@@ -1,1 +1,0 @@
-Represents an object created in a git provider that informs the developer that a bump has been committed and pushed on a branch. Accepting a pull request results in committing the change to the master branch. 
