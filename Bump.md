@@ -1,1 +1,0 @@
-Represents a version bump from a dependency from one version to another version.
