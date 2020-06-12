@@ -1,0 +1,1 @@
+Represents an object that holds the result of the bumping of a repository, notably the number of bumps have been performed.
