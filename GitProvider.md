@@ -1,1 +1,0 @@
-Represents an object that facilitates rest calls to the api of a git provider, such as creating a pull request or obtaining all open pull requests in a remote repository.
