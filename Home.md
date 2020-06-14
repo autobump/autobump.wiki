@@ -2,11 +2,11 @@ Welcome to the autobump wiki!
 
 |Object| Description|
 |------|------------|
-|AutobumpRebaseResult|Represents an object that holds the result of rebasing the branch of a open pull request to the master branch. |
-|AutobumpResult|Represents an object that holds the result of the bumping of a repository, notably the number of bumps have been performed|
+|AutobumpRebaseResult|Represents an object that holds the result of rebasing the branch of an open pull request to the master branch. |
+|AutobumpResult|Represents an object that holds the result of the bumping of a repository, notably the number of bumps that have been performed|
 |Bump|Represents a version bump from a dependency from one version to another version|
 |CommitResult|Represents an object that holds the result of committing a bump to a new branch. It holds the name of the new branch as well as the commit message|
-|DeleteBranchResult|Represents an object that holds the result of deleting a branch, notably the branchname|
+|DeleteBranchResult|Represents an object that holds the result of deleting a branch, notably the branch name|
 |Dependency|Represents a dependency from a project or library onto another library. Only versioned dependencies are taken into consideration for Autobump. A dependency always has a name and a version. A dependency can optionally have a group. E.g. for Maven artifacts, the groupId maps onto the group field. The artifactId maps to the name field and the version maps to the version field. As another example, npm packages only have a name and a version, no group|
 |GitClient|Represents an object that facilitates git actions, such as cloning a repository; creating, committing, pushing and deleting a branch, and rebasing it to the master branch|
 |GitProvider|Represents an object that facilitates rest calls to the api of a git provider, such as creating a pull request or obtaining all open pull requests in a remote repository|
